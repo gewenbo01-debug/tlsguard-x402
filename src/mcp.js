@@ -14,7 +14,7 @@ const TOOL_LIST = [
   {
     name: "audit_tls_config",
     description:
-      "Audit X.509 PEM certificates and Node/Python/Go/Nginx/Caddy/K8s TLS configs for rejectUnauthorized:false, verify=False, InsecureSkipVerify, weak RSA (<2048), missing SAN, TLS 1.0/1.1, weak ciphers, and leaked private keys.",
+      "Audit X.509 PEM certificates and Node/Python/Go/Nginx/Caddy/K8s TLS configs for rejectUnauthorized:false, verify=False, InsecureSkipVerify, weak RSA (<2048), missing SAN, TLS 1.0/1.1, and weak ciphers.",
     annotations: {
       title: "X.509 PEM & TLS Config Security Auditor",
       readOnlyHint: true,
