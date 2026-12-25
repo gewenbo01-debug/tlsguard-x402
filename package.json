@@ -1,0 +1,30 @@
+{
+  "name": "tlsguard-x402",
+  "version": "1.0.0",
+  "description": "Deterministic X.509 PEM certificate, mTLS/Nginx/Node/Go TLS config & SSRF-safe live TLS handshake, CAA & HSTS auditor via x402 ($0.002 Base USDC), MCP & zero-network CLI.",
+  "type": "module",
+  "main": "server.js",
+  "bin": {
+    "tlsguard-x402": "./bin/cli.mjs"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/verify.mjs"
+  },
+  "keywords": [
+    "tls-audit",
+    "x509-certificate",
+    "mtls-security",
+    "ssl-checker",
+    "hsts-preload",
+    "caa-dns",
+    "x402",
+    "mcp",
+    "base-usdc"
+  ],
+  "author": "GeWenbo (gewenbo.eth)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  }
+}

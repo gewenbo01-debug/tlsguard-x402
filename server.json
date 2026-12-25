@@ -1,0 +1,16 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.gewenbo01-debug/tlsguard-x402",
+  "description": "Audit X.509 PEM certs, mTLS/Nginx/Node/Go TLS configs, live TLS handshakes, CAA & HSTS via x402 & MCP.",
+  "repository": {
+    "url": "https://github.com/gewenbo01-debug/tlsguard-x402",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://tlsguard.psyverse.fun/mcp"
+    }
+  ]
+}
