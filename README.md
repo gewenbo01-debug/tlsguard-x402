@@ -1,5 +1,7 @@
 # TLSGuard x402 — Deterministic X.509 PEM, mTLS Config & Live TLS Handshake Auditor
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-gewenbo01-debug-tlsguard-x402-fb48e2b4/badge.svg)](https://www.tensorblock.co/mcp/servers/github-gewenbo01-debug-tlsguard-x402-fb48e2b4)
+
 TLS misconfigurations — `rejectUnauthorized: false`, `TLSv1.0`/`1.1` downgrades, 1024-bit keys, missing intermediate chains, or missing DNS CAA records — silently expose APIs to 0-click MITM and cause sudden cert outages. **TLSGuard x402** provides deterministic static config & X.509 PEM inspection (`<5ms`, zero network) plus SSRF-safe live TLS handshake, CAA & HSTS auditing.
 
 ## Links
